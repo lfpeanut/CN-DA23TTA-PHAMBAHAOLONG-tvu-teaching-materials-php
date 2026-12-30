@@ -1,0 +1,9 @@
+# Không cho truy cập trực tiếp. Tệp chỉ được tải qua index.php?r=tep/download (có kiểm tra đăng nhập).
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
+php_flag engine off
